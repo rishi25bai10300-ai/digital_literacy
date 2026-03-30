@@ -51,7 +51,8 @@ Also includes `social-media-checklist.md` — a responsible social media use gui
 ## Author
 
 **Rishi Goyal** 
-B.Tech – Computer Science & Engineering (Artificial Intelligence & Machine Learning)  
-25BAI10300 
+B.Tech
+Computer Science & Engineering (AI/ML)  
+25BAI10300
 VIT Bhopal University  
 
